@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+alembic
+alembic/env.py
+alembic/versions/*
+alembic/scrpt.py.mako
+alembic.ini
